@@ -2,12 +2,14 @@
 
 <img src="./assets/pixel-bunny.gif" width="150" alt="A tiny pixel bunny waving hello" />
 
-# ✿ hey, i'm atharvi! ✿
+#  Hey, I'm Atharvi Desurkar ! 
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=18&duration=2800&pause=850&color=C9A7EB&center=true&vCenter=true&width=650&lines=computer+science+student+%E2%9C%BF;learning+AI%2FML+one+experiment+at+a+time;building+things%2C+breaking+things%2C+learning+things;curious+about+computer+vision+%26+fintech" alt="Animated introduction" />
+<h2 align="center">CSE | Artificial Intelligence & Machine Learning</h2>
 
-*welcome to my little corner of the internet —*
-*part developer notebook, part experiment scrapbook.*
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=18&duration=3000&pause=1200&color=C9A7EB&center=true&vCenter=true&width=900&lines=I+love+exploring+machine+learning+algorithms;Understanding+how+things+work+under+the+hood;Interested+in+scalable+system+design;Always+curious+to+learn%2C+experiment+%26+build;Looking+forward+to+building+something+together" alt="Animated introduction" />
+</p>
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/atharvi-svg)
 [![Portfolio repository](https://img.shields.io/badge/Portfolio-visit-DBC4F0?style=flat-square&logo=github&logoColor=49365D)](https://github.com/atharvi-svg/Atharvi-portfolio-website)
@@ -17,20 +19,23 @@
 
 ---
 
-## 📎 currently, in my notebook
+## 📎 So , currently I am : 
 
 ```text
-✿ studying       computer science (AI & ML)
-✿ exploring      machine learning · computer vision · information retrieval
-✿ curious about  fintech · research · useful little tools
-✿ usually found  experimenting with an idea or debugging one
+ studying       computer science (AI & ML) , 5th semester 
+ exploring      machine learning · computer vision · information retrieval · Machine Learning System Design
+ curious about  Computer Vision · research · system design · new tech stacks :)
+
 ```
 
 I'm a computer science student who likes understanding how things work by building them.
 I enjoy projects that bring together data, machine learning and practical problem-solving.
 This profile is a growing collection of experiments, research, projects and things I'm learning along the way.
 
-## 🧺 things i've been making
+You can visit my portfolio website here (It's always a work in progress here , gotta keep it updated every now and then ! ) 
+https://atharvi-portfolio-website.vercel.app/
+
+## 🧺 things i've been making (there's more !!!)
 
 <table>
   <tr>
@@ -60,7 +65,7 @@ This profile is a growing collection of experiments, research, projects and thin
   </tr>
 </table>
 
-> more experiments will find their way onto this shelf soon ♡
+> more experiments will find their way onto this shelf soon .
 
 ## 🧰 my current toolbox
 
@@ -76,14 +81,23 @@ This profile is a growing collection of experiments, research, projects and thin
 ![PyTerrier](https://img.shields.io/badge/PyTerrier-6B8E75?style=flat-square)
 ![Pyserini](https://img.shields.io/badge/Pyserini-547A8B?style=flat-square)
 ![Lucene](https://img.shields.io/badge/Lucene-D9411E?style=flat-square)
-![Chroma](https://img.shields.io/badge/ChromaDB-6C4AB6?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-6C4AB6?style=flat-square)
 
-**Building & tooling**
+**Web development**
 
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Databases & infrastructure**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**Deployment & version control**
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 *A snapshot of tools I've worked with or explored — always a work in progress.*
@@ -111,14 +125,18 @@ This profile is a growing collection of experiments, research, projects and thin
 
 </div>
 
-## 💌 say hello
+## Let's say hello
 
 If you're into AI/ML, research, building side projects or exchanging ideas, I'd love to connect.
 
 <div align="center">
 
-**thanks for visiting my little scrapbook!**
+**thanks for visiting **
 
-*stay curious, make things, and be kind to your future self.* ✿
+
+A little side note : 
+
+I'm also very interested in writing articles and essays , and well , just out of curiosity , U might wanna have look at my writings as well ? ( A little creativity helps me come up with better ideas ) 
+https://substack.com/@woveninwords
 
 </div>
