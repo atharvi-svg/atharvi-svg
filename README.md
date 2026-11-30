@@ -28,11 +28,10 @@
 
 ```
 
-I'm a computer science student who likes understanding how things work by building them.
-I enjoy projects that bring together data, machine learning and practical problem-solving.
-This profile is a growing collection of experiments, research, projects and things I'm learning along the way.
+Here , I have uploaded all my projects that I have worked on , be it all the small lab works or the huge 2 month long internship projects , you'd find them all .
 
 You can visit my portfolio website here (It's always a work in progress here , gotta keep it updated every now and then ! ) 
+
 https://atharvi-portfolio-website.vercel.app/
 
 ## 🧺 things i've been making (there's more !!!)
