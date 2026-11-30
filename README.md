@@ -34,7 +34,7 @@ You can visit my portfolio website here (It's always a work in progress here , g
 
 https://atharvi-portfolio-website.vercel.app/
 
-## 🧺 things i've been making (there's more !!!)
+##  things i've been making (there's more !!!)
 
 <table>
   <tr>
@@ -44,7 +44,7 @@ https://atharvi-portfolio-website.vercel.app/
       <p><sub>focus: machine learning · clustering · Flask</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌤️ ShiftSafeAI</h3>
+      <h3> ShiftSafeAI</h3>
       <p>An occupational-health project exploring AQI forecasting, exposure analysis and safer shift-planning recommendations. I worked on the data pipeline, SQLite sensor-data simulation and KNN-based imputation.</p>
       <p><sub>focus: data pipelines · SQLite · KNN · ML workflows</sub></p>
       <a href="https://github.com/divyadharshini-1306/ShiftSafeAI">↗ peek at the project</a>
@@ -52,12 +52,12 @@ https://atharvi-portfolio-website.vercel.app/
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛰️ Generative Satellite Fusion</h3>
+      <h3> Generative Satellite Fusion</h3>
       <p>A capstone exploring multi-modal, multi-temporal optical and SAR satellite-image reconstruction and change detection, with confidence-aware outputs.</p>
       <p><sub>focus: computer vision · image fusion · uncertainty</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 Secure Domain-Adaptive RAG</h3>
+      <h3> Secure Domain-Adaptive RAG</h3>
       <p>Research exploration around domain-adaptive retrieval-augmented generation, query expansion and hybrid retrieval methods.</p>
       <p><sub>focus: information retrieval · RAG · query expansion</sub></p>
     </td>
