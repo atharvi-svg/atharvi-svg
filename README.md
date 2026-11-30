@@ -1,10 +1,12 @@
 <div align="center">
-<p align="center">
-  <img src="./assets/neural-network-banner.gif"
-       width="420"
-       alt="Animated golden neural network" />
-</p>
-#  Hey, I'm Atharvi Desurkar ! 
+<div align="center">
+  <img
+    src="./assets/Shimmering%20Golden%20Neural%20Network.gif"
+    width="420"
+    alt="Shimmering golden neural network animation"
+  />
+</div>
+ Hey, I'm Atharvi Desurkar ! 
 
 <h2 align="center">CSE | Artificial Intelligence & Machine Learning</h2>
 
