@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./assets/neural-network.gif" width="100%" alt="Animated interconnected neural network" />
 #  Hey, I'm Atharvi Desurkar ! 
 
 <h2 align="center">CSE | Artificial Intelligence & Machine Learning</h2>
