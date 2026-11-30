@@ -39,7 +39,7 @@ https://atharvi-portfolio-website.vercel.app/
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 FarmLens AI</h3>
+      <h3> FarmLens AI</h3>
       <p>An AI-powered agriculture project exploring K-Means-based segmentation with a Flask application.</p>
       <p><sub>focus: machine learning · clustering · Flask</sub></p>
     </td>
